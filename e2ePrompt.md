@@ -25,7 +25,7 @@ Summarize the key requirements, acceptance criteria, and testing scope.
 
 **Prompt:**
 
-Based on the user story that we just reviewed, use the playwright-test-planner agent to:
+Based on the user story in E-commerce Checkout Process that we just reviewed, use the playwright-test-planner agent to:
 
 1. Read the application URL and test credentials from the user story
 2. Explore the application and understand all workflows mentioned in the acceptance criteria
@@ -95,7 +95,7 @@ Using insights from the manual exploratory testing:
 - Apply wait strategies and UI behaviors observed during manual testing
 - Incorporate any workarounds for UI quirks discovered
 
-Generate Playwright JavaScript automation scripts:
+Generate Playwright TypeScript automation scripts:
 
 1. Create scripts for each test scenario from the test plan
 2. Organize scripts into appropriate test suite files in: tests/saucedemo-checkout/
@@ -235,7 +235,7 @@ Please perform the following Git operations:
 
 3. Create a commit with the message:
 
-"feat(tests): Add complete test suite for SCRUM-101 checkout workflow
+"feat(tests): Add complete test suite for checkout workflow
 
 - Add user story documentation
 - Add comprehensive test plan with all scenarios
@@ -243,7 +243,7 @@ Please perform the following Git operations:
 - Add automated test scripts for checkout process
 - Include validation, navigation, and edge case tests
 
-Resolves SCRUM-101"
+Resolves checkout flow"
 
 4. Push all changes to the Git repository
 
@@ -263,7 +263,7 @@ Resolves SCRUM-101"
 I want to demonstrate a complete end-to-end QA workflow using natural language and MCP servers.
 
 STEP 1 - READ USER STORY:
-First, read the user story from: user-stories/SCRUM-101-ecommerce-checkout.md
+First, read the user story from: user-stories/E-commerce Checkout Process.md
 Provide a brief summary of what needs to be tested.
 
 STEP 2 - CREATE TEST PLAN:

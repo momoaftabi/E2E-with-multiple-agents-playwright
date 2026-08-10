@@ -1,9 +1,9 @@
-import { test, expect } from '@playwright/test';
+import { test, expect, type Page } from '@playwright/test';
 const APP_URL = 'https://www.saucedemo.com';
 const USERNAME = 'standard_user';
 const PASSWORD = 'secret_sauce';
 
-async function login(page) {
+async function login(page: Page) {
   await page.goto(APP_URL);
   await page.fill('input[data-test="username"]', USERNAME);
   await page.fill('input[data-test="password"]', PASSWORD);
@@ -11,14 +11,14 @@ async function login(page) {
   await expect(page).toHaveURL(/.*inventory.html/);
 }
 
-async function addBackpackToCart(page) {
+async function addBackpackToCart(page: Page) {
   await expect(page.locator('button[id="add-to-cart-sauce-labs-backpack"]')).toBeVisible();
   await page.click('button[id="add-to-cart-sauce-labs-backpack"]');
   await page.click('a.shopping_cart_link');
   await expect(page).toHaveURL(/.*cart.html/);
 }
 
-async function enterCheckoutInfo(page, firstName: string, lastName: string, postalCode: string) {
+async function enterCheckoutInfo(page: Page, firstName: string, lastName: string, postalCode: string) {
   await expect(page.locator('input[data-test="firstName"]')).toBeVisible();
   await expect(page.locator('input[data-test="lastName"]')).toBeVisible();
   await expect(page.locator('input[data-test="postalCode"]')).toBeVisible();
