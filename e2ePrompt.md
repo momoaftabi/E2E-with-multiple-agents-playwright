@@ -219,13 +219,13 @@ Include:
 
 ## 🚀 STEP 7: Commit to Git Repository
 
-**Git Repository URL:** https://github.com/momoaftabi/E2E-with-multiple-gaents-playwright.git
+**Git Repository URL:** https://github.com/momoaftabi/E2E-with-multiple-agents-playwright
 
 **Prompt:**
 
 Now I need to commit all the test artifacts to the Git repository using the GitHub MCP agent.
 
-Git Repository URL: https://github.com/momoaftabi/E2E-with-multiple-gaents-playwright.git
+Git Repository URL: https://github.com/momoaftabi/E2E-with-multiple-agents-playwright
 
 Please perform the following Git operations:
 
